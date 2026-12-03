@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meeting time | Hourgrid</title>
+<meta name="description" content="A meeting time shared from Hourgrid, shown in your own time zone and in every place.">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@700&family=IBM+Plex+Sans:wght@400;600&display=swap">
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="../icon.png">
+<meta name="apple-itunes-app" content="app-id=6819993325">
+</head>
+<body>
+<header><a href="../"><img src="../icon.png" alt=""><span>Hourgrid</span></a></header>
+<main>
+  <section id="meeting" hidden>
+    <h1 data-heading>Meeting time</h1>
+    <p class="when" data-when></p>
+    <p class="note" data-length></p>
+    <button type="button" class="add" data-ics>Add to calendar</button>
+    <h2>In every place</h2>
+    <ul class="places" data-places></ul>
+    <div class="legend"><span><i class="d"></i>Day</span><span><i class="e"></i>Morning or evening</span><span><i class="n"></i>Night</span></div>
+  </section>
+
+  <section id="broken" hidden>
+    <h1>This link is incomplete</h1>
+    <p class="lede">The meeting details in this link are missing or damaged. Ask the person who sent it to share the meeting again from Hourgrid, or copy the whole link including everything after the #.</p>
+  </section>
+
+  <noscript><p class="lede">Turn on JavaScript to see this meeting in your own time zone.</p></noscript>
+
+  <div class="card">
+    <h2 style="margin-top:0.2em">Planned with Hourgrid</h2>
+    <p>See every city's hours side by side and find the time that works for everyone.</p>
+    <a class="store" href="https://apps.apple.com/app/id6819993325"><span><small>Download on the</small>App Store</span></a>
+  </div>
+
+  <p class="note">The meeting details live in the part of the link after the #. Your browser never sends that part to this site's server: the page reads it and works out the times on your device.</p>
+</main>
+<footer>© 2026 Christian Sjøbeck · <a href="../">Hourgrid</a> · <a href="../privacy/">Privacy</a></footer>
+<script src="meeting.js"></script>
+</body>
+</html>
